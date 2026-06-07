@@ -1,0 +1,15 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+prs-mqtt-connector = {editable = true, path = "."}
+prs-connector-core = "==0.10.3"
+
+[dev-packages]
+pytest = ">=7.4"
+pytest-asyncio = ">=0.23"
+
+[requires]
+python_version = "3.12"
